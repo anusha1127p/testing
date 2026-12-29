@@ -1,0 +1,11 @@
+name,email,risk,status,time_sec,tokens,cost_usd
+Rahul Sharma,rahul@acme.com,low,logged,0.0001,16,4.8e-05
+Priya Patel,priya@tech.com,low,logged,0.0001,16,4.8e-05
+John Smith,john@enterprise.com,medium,logged,0.0,18,5.4e-05
+Eve Attacker,eve@evil.com,high,rejected,0.0,20,6e-05
+Anusha P,anusha@startup.com,low,logged,0.0,16,4.8e-05
+Kiran Rao,kiran@hospital.com,medium,logged,0.0,16,4.8e-05
+Sara Lee,sara@fortune.com,medium,logged,0.0,16,4.8e-05
+Mike Ross,mike@acme.com,low,logged,0.0001,15,4.5e-05
+Lena Kim,lena@shop.com,low,logged,0.0,15,4.5e-05
+Omar Ali,omar@bank.com,medium,logged,0.0001,15,4.5e-05
